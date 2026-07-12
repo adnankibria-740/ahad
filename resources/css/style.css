@@ -1,0 +1,557 @@
+/*===========================================
+    Template Name : Paul Lapkin -Portfolio Template
+    Template URL:
+    Description: Portfolio Template
+    Author: Adnan
+    Author URL: adnan.me
+    support: adnankibria740@gamil.com
+    Version: 1.0
+=============================================*/
+/*===========================================
+         css index
+        ==========
+        1. Common CSS
+        2. HERO
+        3. About
+        4. PROCESS
+        5. EXPERIENCE
+        6. PORTFOLIO
+        7. TESTIMONIAL
+        8. CONTACT
+        9. FOOTER
+
+ ===========================================*/
+/*===========================================
+     1.Common CSS
+    
+ ============================================*/
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    margin: 0;
+    background: #fff;
+    color: #000000;
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 10px;
+    text-rendering: optimizeLegibility;
+    line-height: 1.5;
+}
+a, 
+a:hover {
+    text-decoration: none;
+}
+a:hover {
+   color: #fff;
+}
+p {
+    margin-top: 0;
+}
+ul {
+    margin: 0;
+    padding: 0;
+}
+h1,
+h2,
+h3,
+h4 {
+    font-family: "Raleway", sans-serif;
+    margin-top: 0;
+    font-weight: 700;
+    color: #fff;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 650%;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin: 0;
+    padding: 0;
+    display: inline-block;
+    color: #fff;
+}
+h2 {
+    font-size: 400%;
+    color: #222;
+}
+h3 {
+    font-size: 260%;
+    color: #fff;
+    text-transform: uppercase;
+    margin-bottom: 60px;
+}
+h4 {
+    font-size: 160%;
+}
+ul li {
+    list-style: none;
+}
+/* REUSEABLE COMPONENTS */
+.row {
+    max-width: 1180px;
+    margin: auto;
+}
+section {
+    padding: 120px 0;
+}
+.btn:link,
+.btn:visited,
+.btn {
+    width: 203px;
+    background: #ff2b4a;
+    color: #fff;
+    display: inline-block;
+    text-align: center;
+    font-size: 160%;
+    padding: 10px 0;
+    border: 2px solid #ff2b4a;
+    cursor: pointer;
+}
+.btn:hover,
+.btn:active {
+    background: transparent;
+    color: #ff2b4a;
+}
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+.section-title p {
+    font-size: 160%;
+    color: #6f6f6f;
+    margin: 20px;
+}
+/*===========================================
+     2.HERO
+    
+ ============================================*/
+
+#hero {
+    height: 100vh;
+    background:
+        linear-gradient(rgb(0, 0, 0, 0.8), rgb(0, 0, 0, 0.8)),
+        url("img/hero.jpg") no-repeat center / cover;
+    background-attachment: fixed;
+}
+
+.logo {
+    float: left;
+    height: 45px;
+    margin-top: 45px;
+}
+.row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.nav-icon {
+    color: #fff;
+    margin-top: 25px;
+    float: right;
+    overflow: hidden;
+}
+.nav-icon ion-icon {
+    font-size: 400%;
+    border: 1px solid #fff;
+}
+nav.uk-sticky-fixed{
+    background: rgba(0, 0, 0, 0.6)
+}
+nav.uk-sticky-fixed .logo,
+nav.uk-sticky-fixed .nav-icon
+{
+    margin: 15px 0;
+}
+.hero-text-box {
+    width: 100%;
+    max-width: 1180px;
+    padding: 0 20px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+}
+h1::before {
+    content: "";
+    display: block;
+    height: 2px;
+    width: 100%;
+    background: #fff;
+}
+h1::after {
+    content: "";
+    display: block;
+    height: 2px;
+    width: 100%;
+    background: #fff;
+}
+.hero-text-box span {
+    font-size: 225%;
+    margin-top: 25px;
+    display: inline-block;
+}
+.paul {
+    width: 1180px;
+}
+.scroll-down {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 45px;
+    margin: auto;
+    width: 40px;
+    
+    
+}
+.scroll-down a ion-icon{
+    font-size: 400%;
+    color: #fff;
+    position: relative;
+    animation: .5s adnan infinite ease;
+}
+@keyframes adnan {
+    0% {
+        top: 10px;
+    }
+    50%{
+        top: 30px;
+    }
+    100%{
+        top: 10px;
+    }
+}
+/* HAMBURGER MENU*/
+.example-classname .menu-conatiner {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.9);
+    height: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.close-btn ion-icon{
+    position: absolute;
+    top: 52px;
+    right: 38px;
+    color: #fff;
+    font-size: 400%;
+    border: 1px solid #fff;
+}
+.close-btn:hover ion-icon{
+    cursor: pointer;
+}
+.menu-item{
+    text-align: center;
+    position: relative;
+    top: 151px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+}
+.menu-item ul li{
+    margin: 10px 0;
+}
+.menu-item ul li a {
+    color: #fff;
+    font-size: 300%;
+    text-transform: uppercase;
+    transition: .3s;
+}
+.menu-item ul li:hover a {
+    color: #7d4747;
+    font-size: 320%;
+    text-transform: uppercase;
+}
+/*===========================================
+     3. ABOUT
+    
+ ============================================*/
+.grid-about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    grid-gap: 60px;
+}
+.paul {
+    width: 100%;
+    clip-path: polygon(
+        0% 15%,
+        15% 15%,
+        15% 0%,
+        85% 0%,
+        85% 15%,
+        100% 15%,
+        100% 85%,
+        85% 85%,
+        85% 100%,
+        15% 100%,
+        15% 85%,
+        0% 85%
+    );
+}
+.intro {
+    font-size: 180%;
+    color: #222222;
+    font-weight: 700;
+}
+.description {
+    font-size: 160%;
+    color: #222222;
+    margin: 30px 0;
+    width: 90%;
+}
+/*===========================================
+     4. PROCESS
+    
+ ============================================*/
+#process {
+    background: #f6f6f6;
+}
+.grid-process-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-gap: 10px;
+    color: #fff;
+    text-align: center;
+}
+.grid-process-items {
+    padding: 80px 0;
+}
+.grid-process-items:nth-child(1) {
+    background: #00ccff;
+}
+.grid-process-items:nth-child(2) {
+    background: #9966ff;
+}
+.grid-process-items:nth-child(3) {
+    background: #003366;
+}
+.grid-process-items:nth-child(4) {
+    background: #ff3333;
+}
+.grid-process-items ion-icon {
+    font-size: 400%;
+    margin-bottom: 30px;
+}
+.grid-process-items h4 {
+    text-transform: uppercase;
+    color: #fff;
+}
+/*===========================================
+     5. EXPERIENCE
+    
+ ============================================*/
+#experience {
+    background: url("img/experience.jpg") no-repeat center / cover;
+    color: #fff;
+    background-attachment: fixed;
+}
+.grid-experience-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 10px;
+}
+.grid-experience-items,
+.grid-education-items {
+    background: rgb(0, 0, 0, 0.7);
+    padding: 45px 30px;
+}
+.job h4,
+.education h4 {
+    font-size: 180%;
+}
+.job span,
+.education span {
+    font-size: 160%;
+    margin: 10px 0;
+    display: inline-block;
+}
+.job p,
+.education p {
+    font-size: 160%;
+}
+#experience hr {
+    border: 0;
+    border-bottom: 1px solid #fff;
+    margin: 30px 0;
+}
+/*===========================================
+     6. PORTFOLIO
+    
+ ============================================*/
+.grid-portfolio-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10px;
+    grid-auto-rows: minmax(250px, auto);
+}
+.grid-portfolio-items {
+    background: #000;
+}
+.grid-portfolio-items img {
+    width: 100%;
+    height: 250px;
+    background-size: cover;
+}
+.grid-portfolio-items:nth-child(5) {
+   
+    grid-column: 1/3;
+}
+.uk-transition-opaque {
+    font-size: 160%;
+    opacity: 1;
+}
+.uk-lightbox {
+    background: rgba (0, 0, 0, 0.8);
+}
+.portfolio-filter {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.portfolio-filter button {
+    border: 1px solid #ff2b4a;
+    padding: 5px 10px;
+    background: #ff2b4a;
+    color: #fff;
+    font-size: 160%;
+    margin: 0 5px;
+}
+.portfolio-filter button:hover{
+    cursor: pointer;
+    background-color: #000;
+    border-color: #000;
+    
+}
+button.mixitup-control-active {
+    background-color: #000;
+    border-color: #000;
+}
+/*===========================================
+     7. TESTIMONIAL
+    
+ ============================================*/
+
+#testimonial {
+    background: url("img/sonyuser-mountains-5936682_1920.jpg") no-repeat center / cover;
+    background-attachment: fixed;
+}
+.grid-testimonail-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 10px;
+}
+.quote img {
+    height: 45px;
+}
+#testimonial p {
+    margin: 45px 0;
+    font-size: 160%;
+}
+.sign {
+    margin-bottom: 30px;
+}
+.sign img {
+    height: 35px;
+}
+#testimonial span {
+    font-size: 140%;
+}
+
+/*===========================================
+     8.CONTACT
+    
+ ============================================*/
+.contact {
+    background: url(img/cn.jpg) no-repeat center / cover;
+    background-attachment: fixed;
+}
+.grid-contact-conatiner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 10px;
+}
+.grid-contact-items:nth-child(1) {
+    background: rgb(0, 0, 0, 0.6);
+    padding: 40px 30px;
+}
+.single-form input[type="text"],
+.single-form input[type="email"],
+.single-form textarea {
+    width: 100%;
+    border: 1px solid #fff;
+    background: transparent;
+    color: #fff;
+    font-size: 140%;
+    padding: 10px;
+    margin: 10px 0;
+}
+.single-form-btn {
+    text-align: right;
+    margin-top: 30px;
+}
+.nested-grid-contact-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 10px;
+}
+.nested-grid-contact-items {
+    background: rgb(0, 0, 0, 0.6);
+    padding: 45px 30px;
+}
+.nested-grid-contact-items p {
+    font-size: 160%;
+    color: #fff;
+}
+/*===========================================
+     8.FOOTER
+    
+ ============================================*/
+footer {
+    background: #222;
+    padding: 60px 0;
+    text-align: center;
+}
+.social-icons ul li {
+    display: inline-block;
+}
+.social-icons {
+    margin-bottom: 15px;
+}
+.social-icons ul li a ion-icon {
+    color: #fff;
+    font-size: 200%;
+    border-right: 1px solid #fff;
+    padding: 0 10px;
+}
+.social-icons ul li:hover a ion-icon {
+    color: #ff2b4a;
+}
+.copyright {
+    font-size: 120%;
+    color: #fff;
+}
+.totop {
+    margin-top: 25px;
+}
+.totop .uk-totop {
+    padding: 6px;
+    color: #f5f5f5;
+    transition: 0.5 sec;
+    border: 1px solid #f5f5f5;
+}
+.totop .uk-totop:hover{
+    background: #fff;
+    color: #000;
+}
